@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello, World.
 
 I’m an embedded systems engineer and a physicist who finds beauty both in the **certainty of embedded design** and the **uncertainty of quantum mechanics**.
 
